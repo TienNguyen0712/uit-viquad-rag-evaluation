@@ -61,7 +61,8 @@ Thông tin trích dẫn
 Hướng dẫn tải: 
 
 ```
-pip instal; -r requirements.txt
+pip install -r requirements.txt
 
 python prepare_data.py
 ```
+
