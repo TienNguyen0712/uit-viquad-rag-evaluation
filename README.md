@@ -61,7 +61,7 @@ Thông tin trích dẫn
 Hướng dẫn tải: 
 
 ```
-pip instal dataset
+pip instal; -r requirements.txt
 
 python prepare_data.py
 ```
