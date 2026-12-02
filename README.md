@@ -1,5 +1,15 @@
 # Đánh giá hệ thống truy xuất cho RAG tiếng Việt trên UIT-ViQuAD 2.0
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-sentence--transformers-EE4C2C?logo=pytorch&logoColor=white)](https://www.sbert.net/)
+[![Dataset](https://img.shields.io/badge/Dataset-UIT--ViQuAD%202.0-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/taidng/UIT-ViQuAD2.0)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TienNguyen0712/uit-viquad-rag-evaluation/blob/main/notebooks/03_dense.ipynb)
+
+![nDCG@10](https://img.shields.io/badge/nDCG%4010-0.947-2ea44f)
+![Recall@1](https://img.shields.io/badge/Recall%401-0.893-2ea44f)
+![Recall@10](https://img.shields.io/badge/Recall%4010-0.990-2ea44f)
+![Pipeline](https://img.shields.io/badge/pipeline-BM25%20%2B%20bge--m3%20%E2%86%92%20RRF%20%E2%86%92%20rerank-blue)
+
 Dự án xây dựng và đánh giá có kiểm soát tầng **truy xuất (retrieval)** của một hệ thống RAG tiếng Việt: từ BM25 tự cài đặt, dense retrieval, gộp bằng RRF đến rerank bằng cross-encoder. Mọi lựa chọn tham số làm trên tập dev; tập test chỉ chấm một lần, kèm khoảng tin cậy bootstrap và kiểm định ghép cặp.
 
 ## Kết quả chính
