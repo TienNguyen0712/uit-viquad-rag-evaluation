@@ -52,10 +52,11 @@ Sources: [Hugging Face](https://huggingface.co/datasets/taidng/UIT-ViQuAD2.0) ·
 
 Conversion to a retrieval task in BEIR format (`prepare_data.py`):
 
-- Uses the `validation` split. Each unique context is one document: **5,317 passages**, about 177 syllables on average.
+- The corpus contains every unique context from **all splits** (train and validation): **5,317 passages**, about 177 syllables on average. Passages from articles with no evaluation questions act as distractors.
 - Keeps the **2,653 answerable questions** and drops the 1,161 unanswerable ones (`is_impossible`).
 - `qrels`: each question has exactly one relevant passage, the one its author was reading.
 - **Dev/test split by article** (`title`), so questions from the same article never land on both sides: dev has 551 questions from 4 articles, test has 2,102 questions from 15 articles.
+
 
 The data is not committed to this repository. Download it with `prepare_data.py` and follow the dataset authors' terms of use (research purposes only).
 
