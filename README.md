@@ -92,7 +92,7 @@ Article-level CIs are 3–4× wider than question-level ones. Questions from the
 | BM25 | ~11 ms (pure Python) | No |
 | Dense e5-small / bge-m3 | 0.6 ms / 5.1 ms (T4; corpus encoding 31 s / 278 s) | Yes, for encoding |
 | RRF | negligible | No |
-| Rerank top-50 | … ms (T4, fp16) | Yes |
+| Rerank top-50 | 2.0 ms (T4, fp16) | Yes |
 
 ## 4. Limitations
 
