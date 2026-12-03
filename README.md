@@ -6,7 +6,7 @@
 [![Sentence Transformers](https://img.shields.io/badge/sentence--transformers-0A66C2)](https://www.sbert.net/)
 [![Dataset](https://img.shields.io/badge/Dataset-UIT--ViQuAD%202.0-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/taidng/UIT-ViQuAD2.0)
 [![Language](https://img.shields.io/badge/Language-Vietnamese-DA251D)](#1-data)
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TienNguyen0712/uit-viquad-rag-evaluation/blob/main/notebooks/03_dense.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TienNguyen0712/uit-viquad-rag-evaluation/blob/main/notebooks/01_understanding_data.ipynb)
 
 ![nDCG@10](https://img.shields.io/badge/nDCG%4010-0.947-2ea44f)
 ![Recall@1](https://img.shields.io/badge/Recall%401-0.893-2ea44f)
